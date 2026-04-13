@@ -59,10 +59,10 @@ Humidity    ↗
 
 **Simple Definition:** An AI that understands and generates human language.
 
-**Examples You've Heard Of:**
-- ChatGPT
-- Google Bard
-- Claude (the AI you're talking to now!)
+**Examples You May Know:**
+- GPT-4 (OpenAI)
+- Gemini (Google)
+- LLaMA (Meta)
 
 **In Our Research:**
 We use THREE smaller language models:
